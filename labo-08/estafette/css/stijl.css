@@ -15,7 +15,7 @@ body{
     height:25svh ;
     width: 25svh;
     animation:blok ;
-    animation-duration: 2s;
+    animation-duration: 10s;
     animation-iteration-count: infinite;
     animation-direction: alternate
 

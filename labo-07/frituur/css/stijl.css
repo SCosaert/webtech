@@ -2,9 +2,73 @@
 
 /* === tokens: five colour roles in hsl (7.7) === */
 :root {
-
+--color-oppervlak:hsl(45 60% 96%);
+--color-ink:hsl(25 30% 12%);
+--color-gedempt:hsl(25 10% 40%);
+--color-accent:hsl(22 85% 40%);
+--color-lijn: hsl(40 25% 80%);
+--color-donker_oppervlak: hsl(25 15% 10%);
+--color-donker_ink:hsl(40 30% 92%);
+--color-donker_gedempt:hsl(30 10% 70%);
+--color-donker_accent:hsl(32 90% 62%);
+--color-donker_lijn:hsl(25 10% 28%);
+--text-s: 0.8rem;
+--text-m:1rem;
+--text-l:1.25rem;
+--text-xl:1.563rem;
+--text-xxl:1.953rem;
+--text-xxxl:2.441rem;
+--space-xs:0.25rem;
+--space-s:0.5rem;
+--space-m:1rem;
+--space-l:2rem;
+--space-xl:4rem;
+--fond-kop:Georgia;
+--fond-tekst:Verdana;
 }
 
 /* === base === */
+body{
+background-color: var(--color-oppervlak);
+margin: 0;
 
+}
+header{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-l);
+}
+.naam{
+
+    font-size: var(--text-xxl);
+    line-height: 1.1;
+    color: var(--color-accent);
+}
+.slogan{
+    color: var(--color-gedempt);
+    padding-top: var(--space-xs);
+}
+main{
+    max-width:56rem;
+    display: grid;
+    align-content: center;
+    grid-template-columns: 16rem 16rem 16rem;
+    
+    gap: var(--space-l);
+    margin: auto;
+    padding: var(--space-m) var(--space-l);
+    
+}
+h2{
+    font-family: var(--fond-kop);
+    color: var(--color-ink);
+    border-bottom: solid var(--color-accent) 2px ;
+}
+aside{
+border: solid var(--color-lijn) 2px;
+
+}
 /* === dark mode: tokens only (7.9) === */
