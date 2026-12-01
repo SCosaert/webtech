@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Het juiste input-type</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <h1>Het juiste input-type</h1>
+  <form action="bedankt.html" method="get">
+    <div>
+      <label for="email">E-mailadres</label>
+      <input type="email" id="email" name="email">
+    </div>
+    <div>
+      <label for="telefoon">Telefoon</label>
+      <input type="tel" id="telefoon" name="telefoon">
+    </div>
+    <div>
+      <label for="datum">Datum</label>
+      <input type="date" id="datum" name="datum">
+    </div>
+    <div>
+      <label for="aantal">Aantal</label>
+      <input type="number" id="aantal" name="aantal" min="1" max="6">
+    </div>
+    <div>
+      <label for="kleur">Kleur</label>
+      <input type="color" id="kleur" name="kleur" value="#4338ca">
+    </div>
+    <div>
+      <label for="volume">Volume</label>
+      <input type="range" id="volume" name="volume" min="0" max="10">
+    </div>
+    <button type="submit">Verzend</button>
+  </form>
+</body>
+</html>

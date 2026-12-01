@@ -1,0 +1,26 @@
+body {
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 4rem; }
+input { max-width: 100%; }
+:focus-visible { outline: 3px solid #4338ca; outline-offset: 4px; }
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0.5rem;
+  background: #4338ca;
+  color: white;
+  transform: translateY(-100%);
+}
+
+.skip-link:focus { transform: translateY(0); }

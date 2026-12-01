@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Radio buttons en checkboxes</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <h1>Radio buttons en checkboxes</h1>
+  <form action="bedankt.html" method="get">
+    <fieldset>
+      <legend>Hoe neem je deel?</legend>
+      <input type="radio" id="online" name="deelname" value="online">
+      <label for="online">Online</label>
+      <input type="radio" id="campus" name="deelname" value="campus">
+      <label for="campus">Op de campus</label>
+    </fieldset>
+  
+    <div>
+      <input type="checkbox" id="nieuwsbrief" name="nieuwsbrief" value="ja">
+      <label for="nieuwsbrief">Stuur mij de nieuwsbrief</label>
+    </div>
+    <button type="submit">Verzend</button>
+  </form>
+</body>
+</html>

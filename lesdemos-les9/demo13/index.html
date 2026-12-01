@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De skip-link</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <a class="skip-link" href="#inhoud">Ga naar de inhoud</a>
+  <nav aria-label="Hoofdnavigatie">
+    <a href="#inhoud">Home</a>
+    <a href="#inhoud">Workshops</a>
+    <a href="#inhoud">Contact</a>
+  </nav>
+  
+  <main id="inhoud" tabindex="-1">
+    <h1>Schrijf je in</h1>
+    <form action="bedankt.html" method="get">
+      <label for="email">E-mailadres</label>
+      <input type="email" id="email" name="email">
+      <button type="submit">Verzend</button>
+    </form>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Validatie zonder JavaScript</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <h1>Validatie zonder JavaScript</h1>
+  <form action="bedankt.html" method="get">
+    <div>
+      <label for="gebruikersnaam">Gebruikersnaam (verplicht, minstens 3 tekens)</label>
+      <input type="text" id="gebruikersnaam" name="gebruikersnaam"
+             required minlength="3">
+    </div>
+    <div>
+      <label for="email">E-mailadres (verplicht)</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div>
+      <label for="gasten">Aantal gasten (verplicht, 1 tot 6)</label>
+      <input type="number" id="gasten" name="gasten"
+             required min="1" max="6" step="1">
+    </div>
+    <div>
+      <label for="postcode">Belgische postcode (verplicht)</label>
+      <input type="text" id="postcode" name="postcode" required
+             inputmode="numeric" pattern="[1-9][0-9]{3}"
+             aria-describedby="postcode-hulp">
+      <p id="postcode-hulp">Vier cijfers, bijvoorbeeld 2000.</p>
+    </div>
+    <button type="submit">Verzend</button>
+  </form>
+</body>
+</html>

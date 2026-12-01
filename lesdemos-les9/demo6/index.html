@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automatisch invullen en uitleg</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <h1>Automatisch invullen en uitleg</h1>
+  <form action="bedankt.html" method="get">
+    <div>
+      <label for="naam">Naam</label>
+      <input type="text" id="naam" name="naam" autocomplete="name">
+    </div>
+    <div>
+      <label for="email">E-mailadres</label>
+      <input type="email" id="email" name="email" autocomplete="email"
+             aria-describedby="email-hulp">
+      <p id="email-hulp">Hier ontvang je de bevestiging.</p>
+    </div>
+    <button type="submit">Verzend</button>
+  </form>
+</body>
+</html>

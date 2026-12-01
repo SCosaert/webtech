@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Een fout tonen met :has()</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <h1>Een fout tonen met :has()</h1>
+  <form action="bedankt.html" method="get">
+    <div class="veld">
+      <label for="email">E-mailadres (verplicht)</label>
+      <input type="email" id="email" name="email" required
+             aria-describedby="email-hulp">
+      <p class="fout" id="email-hulp">
+        Vul een e-mailadres in, zoals naam@voorbeeld.be.
+      </p>
+    </div>
+    <button type="submit">Verzend</button>
+  </form>
+</body>
+</html>

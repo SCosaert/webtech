@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keuzelijst, tekstvak en knoppen</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <h1>Keuzelijst, tekstvak en knoppen</h1>
+  <form action="bedankt.html" method="get">
+    <div>
+      <label for="onderwerp">Onderwerp (verplicht)</label>
+      <select id="onderwerp" name="onderwerp" required>
+        <option value="">Kies een onderwerp</option>
+        <option value="vraag">Een vraag</option>
+        <option value="feedback">Feedback</option>
+      </select>
+    </div>
+    <div>
+      <label for="bericht">Bericht</label>
+      <textarea id="bericht" name="bericht" rows="3"></textarea>
+    </div>
+    <button type="button">Deze knop verzendt niet</button>
+    <button type="submit">Verzend</button>
+  </form>
+</body>
+</html>

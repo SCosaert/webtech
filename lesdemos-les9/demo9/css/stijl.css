@@ -1,0 +1,28 @@
+body {
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+form {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 28rem;
+}
+
+label {
+  display: block;
+}
+
+:root { --color-fout: #b00020; }
+input { width: 100%; border: 2px solid #767676; }
+.fout { display: none; color: var(--color-fout); }
+
+input:user-invalid { border-color: var(--color-fout); }
+.veld:has(:user-invalid) > label { color: var(--color-fout); }
+.veld:has(:user-invalid) > .fout { display: block; }

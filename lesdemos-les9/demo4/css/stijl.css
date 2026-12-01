@@ -1,0 +1,13 @@
+body {
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+form { max-width: 30rem; }
+fieldset, form > div { margin-bottom: 1rem; }

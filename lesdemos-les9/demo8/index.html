@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>:invalid en :user-invalid</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/stijl.css">
+</head>
+<body>
+  <h1>:invalid en :user-invalid</h1>
+  <form class="met-invalid" action="bedankt.html" method="get">
+    <label for="email-direct">Met :invalid — e-mailadres (verplicht)</label>
+    <input type="email" id="email-direct" name="email" required>
+    <button type="submit">Verzend</button>
+  </form>
+  
+  <form class="met-user-invalid" action="bedankt.html" method="get">
+    <label for="email-later">Met :user-invalid — e-mailadres (verplicht)</label>
+    <input type="email" id="email-later" name="email" required>
+    <button type="submit">Verzend</button>
+  </form>
+</body>
+</html>
