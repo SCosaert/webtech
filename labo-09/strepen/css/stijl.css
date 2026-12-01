@@ -2,11 +2,87 @@
 
 /* === tokens: a picture has no roles, so name each token after its colour === */
 :root {
-
+    --color-crème:hsl(42 70% 93%);
+    --color-inkt:hsl(45 20% 15%);
+    --color-marine:hsl(225 90% 32%);
+    --color-geel:hsl(47 100% 50%);
+    --color-zand:hsl(36 60% 88%);
+    --color-rood:hsl(2 100% 61%);
+    --color-blauw:hsl(224 80% 47%);
+    --color-hemel:hsl(225 82% 57%);
+    --color-wit:hsl(48 100% 98%);
+    --color-zwart:hsl(0 0% 0%);
+}
+/* === the canvas: four columns that fill the window (4.5) === */
+.doek{
+    display: grid;
+    grid-template-columns: 10% 24% 6% auto;
+     height: 100vh;
+}
+/* === column 1: six dashes (8.3), bands and a corner (8.7) === */
+.rand{
+display:grid;
+grid-template-rows: auto 7.5rem 18rem;
 }
 
-/* === the canvas: four columns that fill the window (4.5) === */
+.snippers{
+    background-color: var(--color-crème);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+      
+}
 
-/* === column 1: six dashes (8.3), bands and a corner (8.7) === */
+ .snippers span{
+    background: var(--color-inkt);
+    display:block;
+    width: 4.5rem;
+    height: 1rem;
+}
 
+.snippers span:nth-child(1){transform: rotate(-50deg);}
+.snippers span:nth-child(2){transform: rotate(0deg);}
+.snippers span:nth-child(3){transform: rotate(55deg);}
+.snippers span:nth-child(4){transform: rotate(-30deg);}
+.snippers span:nth-child(5){transform: rotate(65deg);}
+.snippers span:nth-child(6){transform: rotate(-20deg);}
+
+.banden{
+    background: repeating-linear-gradient(
+        to bottom,
+        var(--color-marine) 0rem 2.5rem,
+        var(--color-crème)  2.5rem 5rem
+    );
+}
+.hoek{
+    background: repeating-linear-gradient(
+        135deg,
+        var(--color-geel) 0rem 6rem,
+        var(--color-zand) 6rem 9rem
+
+    );
+}
 /* === column 2 to 4: one repeating gradient each (8.7) === */
+.breed{
+    background: repeating-linear-gradient(
+        135deg,
+        var(--color-rood) 0rem 6rem,
+        var(--color-blauw)6rem 12rem
+    );
+}
+.blokken{
+    background: repeating-linear-gradient(
+        to bottom,
+        var(--color-zwart) 0rem 3.5rem,
+        var(--color-wit) 3.5rem 7rem
+    );
+}
+.fijn{
+    background: repeating-linear-gradient(
+       135deg,
+       var(--color-hemel) 0rem 3.5rem,
+       var(--color-wit) 3rem 6rem 
+    );
+}
