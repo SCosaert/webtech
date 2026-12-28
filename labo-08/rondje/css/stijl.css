@@ -2,26 +2,30 @@
 
 /* === tokens: colours, one duration and one curve (8.1) === */
 :root {
---curve: ease-out;
+  --papier: hsl(47 20% 92%);
+  --geel: hsl(50 88% 61%);
+  --oranje: hsl(27 67% 48%);
+  --rood: hsl(8 72% 35%);
+  --bordeaux: hsl(2 80% 25%);
+
+  --duur: 8s;
+  --curve: ease-in-out;
 }
 
 
-body{
-background-color:hsl(47 20% 92%) ;
- max-height: 100vh;
-    max-width: 100vh;
+
+.piste {
+  height: 100svh;
+  background-color: var(--papier);
 }
 
 .blok {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  width: 50vw;
-  height: 50vh;
+  
+  width: 50%;
+  height: 50%;
   background-color:hsl(50 88% 61%);
   animation-name: vierkand;
   animation-duration: 8s;
-  animation-timing-function: linear;
   animation-iteration-count: infinite;
   
 }
@@ -33,19 +37,24 @@ background-color:hsl(47 20% 92%) ;
 / === keyframes: four stops, a place and a colour each === */
 
 @keyframes vierkand {
-  25% {
-    transform: translateX(calc(100vw - 100%));background-color:hsl(27 67% 48%);
+  0%,100% {transform: translate(0,0);background-color:hsl(50 88% 61%);
   }
-  50% {
-    transform: translateX(calc(100vw - 100%));background-color:hsl(8 72% 35%);
+  25% {transform: translate(100%,0);background-color:hsl(27 67% 48%);
   }
-  75% {
-    transform: translateX(calc(100vw - 100%));background-color:hsl(2 80% 25%);
+  50% {transform: translate(100%,100%);background-color:hsl(8 72% 35%);
   }
-  100% {
-    transform: translateX(calc(100vw - 100%));
+  75% {transform: translate(0,100%);background-color:hsl(2 80% 25%);
   }
 }
 
 
 /* === reduced motion (8.5) === */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

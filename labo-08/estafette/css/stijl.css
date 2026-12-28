@@ -15,13 +15,13 @@ body{
     height:25svh ;
     width: 25svh;
     animation:blok ;
-    animation-duration: 10s;
+    animation-duration: 8s;
     animation-iteration-count: infinite;
     animation-direction: alternate
 
    
 }
-@keyframes blok{50%{transform: translate(88vw, 0)}}
+@keyframes blok{50%{transform: translate(75vw, 0)}}
 
 .loper:nth-child(1){
     background-color: hsl(165 34% 47%);
